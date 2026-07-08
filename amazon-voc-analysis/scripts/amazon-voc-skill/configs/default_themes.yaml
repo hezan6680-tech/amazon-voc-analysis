@@ -1,0 +1,42 @@
+{
+  "category_name": "Generic Amazon Product",
+  "language": "en",
+  "return_keywords": ["return", "returned", "refund", "replacement", "defective", "broken", "not working"],
+  "purchase_keywords": ["bought", "needed", "wanted", "gift", "replacement", "for work", "for home"],
+  "themes": [
+    {
+      "id": "quality",
+      "label": "Quality / Durability",
+      "positive_keywords": ["quality", "durable", "well made", "reliable", "solid"],
+      "negative_keywords": ["broke", "broken", "defective", "cheap", "poor quality", "stopped working"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Run durability testing.", "Track defect patterns.", "Improve warranty messaging."]
+    },
+    {
+      "id": "usability",
+      "label": "Usability",
+      "positive_keywords": ["easy", "simple", "works", "convenient"],
+      "negative_keywords": ["hard", "difficult", "confusing", "doesn't work", "problem"],
+      "severity": 4,
+      "fixability": 4,
+      "business_impact": 4,
+      "kano_type": "must-have",
+      "product_actions": ["Improve instructions.", "Simplify setup.", "Test first-use experience."]
+    },
+    {
+      "id": "value_price",
+      "label": "Value / Price",
+      "positive_keywords": ["value", "worth", "price", "affordable", "deal"],
+      "negative_keywords": ["expensive", "overpriced", "not worth", "waste of money"],
+      "severity": 3,
+      "fixability": 2,
+      "business_impact": 5,
+      "kano_type": "performance",
+      "product_actions": ["Align claims with price.", "Strengthen value proof.", "Avoid overclaiming."]
+    }
+  ]
+}
+

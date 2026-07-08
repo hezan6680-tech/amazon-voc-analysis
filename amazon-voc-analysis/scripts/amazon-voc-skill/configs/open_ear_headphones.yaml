@@ -1,0 +1,162 @@
+{
+  "category_name": "Open-Ear Headphones",
+  "language": "en",
+  "return_keywords": ["return", "returned", "refund", "sent back", "replacement", "stopped working", "broke", "defective", "unusable"],
+  "purchase_keywords": ["bought", "wanted", "needed", "for running", "for work", "for gym", "for cycling", "for office", "small ears", "glasses", "open ear", "awareness", "safe", "gift"],
+  "themes": [
+    {
+      "id": "comfort",
+      "label": "Comfort / Long-wear comfort",
+      "positive_keywords": ["comfortable", "comfort", "forget", "all day", "no pain", "lightweight", "doesn't hurt", "not in my ear", "long wear", "soft"],
+      "negative_keywords": ["hurt", "pain", "sore", "pinch", "pressure", "uncomfortable", "too tight", "ear ache", "irritate"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Create small-ear and standard-ear fit validation.", "Run 2-hour and 6-hour wear tests.", "Reduce clamp pressure and hard contact points."]
+    },
+    {
+      "id": "fit_stability",
+      "label": "Fit stability",
+      "positive_keywords": ["secure", "stay put", "stays", "running", "workout", "gym", "cycling", "doesn't fall", "fit well"],
+      "negative_keywords": ["fall", "falls", "loose", "slip", "won't stay", "poor fit", "too big", "too small", "unstable"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Validate fit on running, HIIT, cycling, and small-ear users.", "Offer fit guidance and alternate sizes.", "Tune ear-hook or clip geometry."]
+    },
+    {
+      "id": "sound_quality",
+      "label": "Sound quality",
+      "positive_keywords": ["sound great", "good sound", "sound quality", "clear", "bass", "music", "audio quality", "rich", "crisp", "eq"],
+      "negative_keywords": ["tinny", "bad sound", "weak bass", "poor sound", "muffled", "distorted", "not clear", "no bass", "thin"],
+      "severity": 3,
+      "fixability": 3,
+      "business_impact": 4,
+      "kano_type": "performance",
+      "product_actions": ["Tune EQ presets for voice, workout, and bass.", "Avoid overclaiming bass in Listing.", "Compare sound at 50%, 75%, and 100% volume."]
+    },
+    {
+      "id": "volume",
+      "label": "Volume",
+      "positive_keywords": ["loud enough", "good volume", "plenty loud", "volume is good"],
+      "negative_keywords": ["too quiet", "low volume", "not loud", "can't hear", "volume weak", "quiet"],
+      "severity": 4,
+      "fixability": 3,
+      "business_impact": 4,
+      "kano_type": "performance",
+      "product_actions": ["Validate perceived volume outdoors and in traffic.", "Explain open-ear volume limits honestly.", "Tune max volume without harsh distortion."]
+    },
+    {
+      "id": "open_awareness",
+      "label": "Open awareness / Safety",
+      "positive_keywords": ["hear surroundings", "aware", "awareness", "safe", "traffic", "open ear", "not blocked", "hear people", "office"],
+      "negative_keywords": ["too much outside noise", "can't block noise", "no noise cancel", "not private"],
+      "severity": 2,
+      "fixability": 2,
+      "business_impact": 4,
+      "kano_type": "performance",
+      "product_actions": ["Position as awareness-first, not noise-cancelling.", "Show running, cycling, office, and parenting scenes.", "Clarify open-ear tradeoffs."]
+    },
+    {
+      "id": "battery_charging",
+      "label": "Battery / Charging",
+      "positive_keywords": ["battery", "lasts", "long battery", "charging case", "quick charge", "40h", "charge lasts"],
+      "negative_keywords": ["won't charge", "not charging", "battery died", "short battery", "charging problem", "case won't charge", "one side not charging", "overheat"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Add charging contact reliability tests.", "Run case drop and sweat contamination tests.", "Write clear charging behavior and warranty language."]
+    },
+    {
+      "id": "bluetooth_connection",
+      "label": "Bluetooth connection",
+      "positive_keywords": ["connects quickly", "easy pairing", "bluetooth", "stable connection", "multipoint", "pairs fast"],
+      "negative_keywords": ["disconnect", "disconnects", "pairing problem", "won't pair", "lag", "out of sync", "one side", "left ear", "right ear", "connection drops"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Regression-test pairing, reconnect, and single-ear recovery.", "Test iOS, Android, laptop, and multipoint scenarios.", "Add reset instructions to packaging and A+."]
+    },
+    {
+      "id": "calls_microphone",
+      "label": "Calls / Microphone",
+      "positive_keywords": ["call", "calls", "calls are clear", "mic is good", "microphone", "zoom", "meeting", "phone calls", "voice clear"],
+      "negative_keywords": ["can't hear me", "bad mic", "poor microphone", "wind noise", "call quality bad", "muffled voice", "muffled", "echo", "background noise"],
+      "severity": 4,
+      "fixability": 3,
+      "business_impact": 4,
+      "kano_type": "performance",
+      "product_actions": ["Test calls in office, street, car, and windy environments.", "Avoid promising call-center-grade microphones.", "Add beamforming or noise suppression if feasible."]
+    },
+    {
+      "id": "durability_quality",
+      "label": "Durability / Quality",
+      "positive_keywords": ["well made", "durable", "solid", "reliable", "works great", "build quality", "good quality"],
+      "negative_keywords": ["broke", "broken", "defective", "stopped working", "dead", "cheap", "poor quality", "cracked", "failed", "one side stopped"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Run accelerated life tests and drop tests.", "Track one-side-failure defects by batch.", "Strengthen warranty and replacement process."]
+    },
+    {
+      "id": "glasses_hair_skin",
+      "label": "Glasses / Hair / Skin compatibility",
+      "positive_keywords": ["glasses", "with glasses", "hair", "earrings", "sensitive ears", "small ears", "skin", "piercing"],
+      "negative_keywords": ["interferes with glasses", "tangles hair", "pulls hair", "skin irritation", "doesn't work with glasses", "earrings"],
+      "severity": 3,
+      "fixability": 3,
+      "business_impact": 4,
+      "kano_type": "delighter",
+      "product_actions": ["Add glasses-friendly and hair-friendly fit tests.", "Show compatibility visuals in A+.", "Consider clip-on geometry for small-ear users."]
+    },
+    {
+      "id": "value_price",
+      "label": "Value / Price",
+      "positive_keywords": ["value", "worth", "price", "affordable", "for the money", "cheaper", "great deal", "budget"],
+      "negative_keywords": ["expensive", "overpriced", "not worth", "too much", "cheap quality", "waste of money"],
+      "severity": 3,
+      "fixability": 2,
+      "business_impact": 5,
+      "kano_type": "performance",
+      "product_actions": ["Align claims with price tier.", "Bundle warranty and app value into Listing.", "Avoid premium pricing without premium proof."]
+    },
+    {
+      "id": "app_controls",
+      "label": "App / Controls",
+      "positive_keywords": ["app", "controls", "touch controls", "button", "eq", "find earbuds", "customize", "easy controls"],
+      "negative_keywords": ["bad app", "no app", "controls don't work", "touch too sensitive", "accidental touch", "hard to control", "button problem"],
+      "severity": 2,
+      "fixability": 3,
+      "business_impact": 3,
+      "kano_type": "delighter",
+      "product_actions": ["Offer simple control remapping.", "Add Find Earbuds if app exists.", "Test wet hands and workout accidental touches."]
+    },
+    {
+      "id": "color_style",
+      "label": "Color / Style",
+      "positive_keywords": ["cute", "stylish", "color", "rose gold", "purple", "looks", "design", "jewelry", "sleek"],
+      "negative_keywords": ["ugly", "bulky", "color wrong", "looks cheap", "too big", "not discreet"],
+      "severity": 2,
+      "fixability": 3,
+      "business_impact": 3,
+      "kano_type": "delighter",
+      "product_actions": ["Add lifestyle imagery for clip-on and daily wear.", "Validate color accuracy in listing photos.", "Offer neutral and fashion colors."]
+    },
+    {
+      "id": "leakage_privacy",
+      "label": "Sound leakage / Privacy",
+      "positive_keywords": ["little leakage", "not much leakage", "private enough", "doesn't bother others"],
+      "negative_keywords": ["leak", "leakage", "others can hear", "not private", "too loud for others", "annoying to people"],
+      "severity": 3,
+      "fixability": 2,
+      "business_impact": 3,
+      "kano_type": "performance",
+      "product_actions": ["Measure leakage at common office and commute volumes.", "Explain open-ear privacy limits.", "Develop low-leak office mode if possible."]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon VOC Analysis"
+  short_description: "Chinese Word VOC consulting reports"
+  default_prompt: "Use $amazon-voc-analysis to analyze my Amazon VOC/reviews and generate one Chinese Word full VOC consulting report with category VOC, purchase drivers, satisfaction drivers, complaint drivers, star-layer analysis, product-form/ASIN comparison, KANO, product opportunities, target user, positioning, price band, Listing direction, A+ direction, test checklist, and product development conclusion."

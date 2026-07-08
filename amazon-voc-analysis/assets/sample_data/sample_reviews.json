@@ -1,0 +1,32 @@
+[
+  {"asin": "B0HOOK01", "brand": "Soundcore", "title": "Great for running", "content": "I bought these for running because I wanted open ear awareness. They stay put, feel comfortable, and the sound is good for the price.", "star": 5, "date": "2026-05-12", "verified": true, "image": false, "video": false},
+  {"asin": "B0HOOK01", "brand": "Soundcore", "title": "Good but calls are rough", "content": "Comfortable and battery lasts, but people can't hear me clearly on calls and wind noise is bad.", "star": 4, "date": "2026-05-10", "verified": true, "image": false, "video": false},
+  {"asin": "B0HOOK01", "brand": "Soundcore", "title": "Too quiet outside", "content": "The fit is secure for cycling, but the volume is too quiet near traffic. I like hearing surroundings but music gets lost.", "star": 3, "date": "2026-05-08", "verified": true, "image": false, "video": false},
+  {"asin": "B0HOOK01", "brand": "Soundcore", "title": "One side stopped", "content": "After two weeks the right ear stopped working and the case won't charge it. Returned for a refund.", "star": 1, "date": "2026-05-01", "verified": true, "image": false, "video": false},
+
+  {"asin": "B0CLIP01", "brand": "Soundcore", "title": "Perfect with glasses", "content": "I have small ears and wear glasses. These clip-on earbuds are comfortable, cute, and do not interfere with my frames.", "star": 5, "date": "2026-05-13", "verified": true, "image": true, "video": false},
+  {"asin": "B0CLIP01", "brand": "Soundcore", "title": "Stylish, app is useful", "content": "The app EQ helps a lot and the purple color looks stylish. Sound is clear enough for office work.", "star": 5, "date": "2026-05-09", "verified": true, "image": false, "video": false},
+  {"asin": "B0CLIP01", "brand": "Soundcore", "title": "Falls off during workouts", "content": "They look great but feel loose when I run. One fell off twice at the gym.", "star": 2, "date": "2026-05-04", "verified": true, "image": false, "video": false},
+  {"asin": "B0CLIP01", "brand": "Soundcore", "title": "Leakage in office", "content": "Comfort is good, but coworkers can hear my podcasts at medium volume. Not private enough for a quiet office.", "star": 3, "date": "2026-04-29", "verified": true, "image": false, "video": false},
+
+  {"asin": "B0SHOK01", "brand": "SHOKZ", "title": "Premium comfort", "content": "Expensive but worth it. They are lightweight, connect quickly, and I can hear people and traffic while walking.", "star": 5, "date": "2026-05-11", "verified": true, "image": false, "video": false},
+  {"asin": "B0SHOK01", "brand": "SHOKZ", "title": "High price raises expectations", "content": "Comfort and awareness are excellent, but for this price I expected stronger bass and better call quality.", "star": 4, "date": "2026-05-07", "verified": true, "image": false, "video": false},
+  {"asin": "B0SHOK01", "brand": "SHOKZ", "title": "Bluetooth drops", "content": "They sound clear but Bluetooth disconnects from my laptop and sometimes the left ear is out of sync.", "star": 2, "date": "2026-05-03", "verified": true, "image": false, "video": false},
+  {"asin": "B0SHOK01", "brand": "SHOKZ", "title": "Charging design is annoying", "content": "Battery is okay, but the charging contacts are picky and one side sometimes does not charge.", "star": 3, "date": "2026-04-28", "verified": true, "image": false, "video": false},
+
+  {"asin": "B0BONE01", "brand": "SHOKZ", "title": "Safe for cycling", "content": "Bought for cycling. I can hear traffic, the neckband stays put, and battery lasts for long rides.", "star": 5, "date": "2026-05-12", "verified": true, "image": false, "video": false},
+  {"asin": "B0BONE01", "brand": "SHOKZ", "title": "Not enough bass", "content": "Great awareness and stable fit, but music sounds thin and the bass is weak.", "star": 4, "date": "2026-05-02", "verified": true, "image": false, "video": false},
+  {"asin": "B0BONE01", "brand": "SHOKZ", "title": "Pressure after an hour", "content": "The band is secure but I get sore pressure near my ears after an hour.", "star": 3, "date": "2026-04-26", "verified": true, "image": false, "video": false},
+  {"asin": "B0BONE01", "brand": "SHOKZ", "title": "Stopped working", "content": "Stopped working after a month. Replacement also had connection drops. I returned it.", "star": 1, "date": "2026-04-21", "verified": true, "image": false, "video": false},
+
+  {"asin": "B0BOSE01", "brand": "Bose", "title": "Beautiful and comfortable", "content": "These look like jewelry, feel comfortable, and have clear sound. Best clip-on style I have tried.", "star": 5, "date": "2026-05-06", "verified": true, "image": true, "video": false},
+  {"asin": "B0BOSE01", "brand": "Bose", "title": "Overpriced for calls", "content": "I love the style, but the microphone is poor in meetings. At this price it should be better.", "star": 3, "date": "2026-05-01", "verified": true, "image": false, "video": false},
+  {"asin": "B0BOSE01", "brand": "Bose", "title": "Does not fit my ears", "content": "The clip pinches and hurts my ears after 30 minutes. Returned because I could not wear them.", "star": 1, "date": "2026-04-27", "verified": true, "image": false, "video": false},
+  {"asin": "B0BOSE01", "brand": "Bose", "title": "Good sound but leaks", "content": "Sound quality is good and the design is sleek, but others can hear music in quiet rooms.", "star": 4, "date": "2026-04-19", "verified": true, "image": false, "video": false},
+
+  {"asin": "B0WHITE1", "brand": "OHAYO", "title": "Cheap and useful", "content": "For the money these are a great deal. Comfortable enough for dog walks and I can hear cars.", "star": 5, "date": "2026-05-14", "verified": true, "image": false, "video": false},
+  {"asin": "B0WHITE1", "brand": "OHAYO", "title": "Feels cheap", "content": "The price is low but the case feels cheap and the touch controls are too sensitive.", "star": 3, "date": "2026-05-05", "verified": true, "image": false, "video": false},
+  {"asin": "B0WHITE1", "brand": "OHAYO", "title": "Won't pair", "content": "Would not pair with my phone after the first day. Instructions were confusing and I returned it.", "star": 1, "date": "2026-04-24", "verified": true, "image": false, "video": false},
+  {"asin": "B0WHITE1", "brand": "OHAYO", "title": "Okay backup pair", "content": "They are affordable and comfortable, but not loud enough and calls are muffled.", "star": 4, "date": "2026-04-20", "verified": true, "image": false, "video": false}
+]
+

@@ -1,0 +1,26 @@
+asin,brand,title,content,star,date,verified,image,video
+B0HOOK01,Soundcore,Great for running,"I bought these for running because I wanted open ear awareness. They stay put, feel comfortable, and the sound is good for the price.",5,2026-05-12,true,false,false
+B0HOOK01,Soundcore,Good but calls are rough,"Comfortable and battery lasts, but people can't hear me clearly on calls and wind noise is bad.",4,2026-05-10,true,false,false
+B0HOOK01,Soundcore,Too quiet outside,"The fit is secure for cycling, but the volume is too quiet near traffic. I like hearing surroundings but music gets lost.",3,2026-05-08,true,false,false
+B0HOOK01,Soundcore,One side stopped,"After two weeks the right ear stopped working and the case won't charge it. Returned for a refund.",1,2026-05-01,true,false,false
+B0CLIP01,Soundcore,Perfect with glasses,"I have small ears and wear glasses. These clip-on earbuds are comfortable, cute, and do not interfere with my frames.",5,2026-05-13,true,true,false
+B0CLIP01,Soundcore,Stylish app is useful,"The app EQ helps a lot and the purple color looks stylish. Sound is clear enough for office work.",5,2026-05-09,true,false,false
+B0CLIP01,Soundcore,Falls off during workouts,"They look great but feel loose when I run. One fell off twice at the gym.",2,2026-05-04,true,false,false
+B0CLIP01,Soundcore,Leakage in office,"Comfort is good, but coworkers can hear my podcasts at medium volume. Not private enough for a quiet office.",3,2026-04-29,true,false,false
+B0SHOK01,SHOKZ,Premium comfort,"Expensive but worth it. They are lightweight, connect quickly, and I can hear people and traffic while walking.",5,2026-05-11,true,false,false
+B0SHOK01,SHOKZ,High price raises expectations,"Comfort and awareness are excellent, but for this price I expected stronger bass and better call quality.",4,2026-05-07,true,false,false
+B0SHOK01,SHOKZ,Bluetooth drops,"They sound clear but Bluetooth disconnects from my laptop and sometimes the left ear is out of sync.",2,2026-05-03,true,false,false
+B0SHOK01,SHOKZ,Charging design is annoying,"Battery is okay, but the charging contacts are picky and one side sometimes does not charge.",3,2026-04-28,true,false,false
+B0BONE01,SHOKZ,Safe for cycling,"Bought for cycling. I can hear traffic, the neckband stays put, and battery lasts for long rides.",5,2026-05-12,true,false,false
+B0BONE01,SHOKZ,Not enough bass,"Great awareness and stable fit, but music sounds thin and the bass is weak.",4,2026-05-02,true,false,false
+B0BONE01,SHOKZ,Pressure after an hour,"The band is secure but I get sore pressure near my ears after an hour.",3,2026-04-26,true,false,false
+B0BONE01,SHOKZ,Stopped working,"Stopped working after a month. Replacement also had connection drops. I returned it.",1,2026-04-21,true,false,false
+B0BOSE01,Bose,Beautiful and comfortable,"These look like jewelry, feel comfortable, and have clear sound. Best clip-on style I have tried.",5,2026-05-06,true,true,false
+B0BOSE01,Bose,Overpriced for calls,"I love the style, but the microphone is poor in meetings. At this price it should be better.",3,2026-05-01,true,false,false
+B0BOSE01,Bose,Does not fit my ears,"The clip pinches and hurts my ears after 30 minutes. Returned because I could not wear them.",1,2026-04-27,true,false,false
+B0BOSE01,Bose,Good sound but leaks,"Sound quality is good and the design is sleek, but others can hear music in quiet rooms.",4,2026-04-19,true,false,false
+B0WHITE1,OHAYO,Cheap and useful,"For the money these are a great deal. Comfortable enough for dog walks and I can hear cars.",5,2026-05-14,true,false,false
+B0WHITE1,OHAYO,Feels cheap,"The price is low but the case feels cheap and the touch controls are too sensitive.",3,2026-05-05,true,false,false
+B0WHITE1,OHAYO,Won't pair,"Would not pair with my phone after the first day. Instructions were confusing and I returned it.",1,2026-04-24,true,false,false
+B0WHITE1,OHAYO,Okay backup pair,"They are affordable and comfortable, but not loud enough and calls are muffled.",4,2026-04-20,true,false,false
+

@@ -1,0 +1,151 @@
+{
+  "category_name": "Cat Litter Boxes",
+  "language": "en",
+  "return_keywords": ["return", "returned", "refund", "replacement", "sent back", "broken", "cracked", "defective", "leaks", "leaked", "unusable", "doesn't fit"],
+  "purchase_keywords": ["bought", "needed", "wanted", "large cat", "big cat", "multi cat", "kitten", "senior cat", "dog proof", "odor", "smell", "travel", "stainless steel", "high sides", "top entry", "sifting", "furniture"],
+  "themes": [
+    {
+      "id": "size_fit",
+      "label": "Size accuracy / Large-cat fit",
+      "positive_keywords": ["large", "xl", "extra large", "big enough", "roomy", "fits my cat", "large cat", "big cat", "maine coon", "multi cat"],
+      "negative_keywords": ["too small", "smaller than", "not large", "not xl", "misleading size", "inside dimensions", "doesn't fit", "cramped", "large cat doesn't fit", "not big enough"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Publish true inner dimensions and cat-size guidance.", "Validate with large-cat and multi-cat households.", "Avoid size claims that only reflect outer dimensions."]
+    },
+    {
+      "id": "high_sides_leakage",
+      "label": "High sides / Anti-leakage",
+      "positive_keywords": ["high sides", "high walls", "no leak", "doesn't leak", "anti leak", "pee stays", "urine stays", "splash guard", "no accidents"],
+      "negative_keywords": ["leak", "leaks", "leaked", "urine leaked", "pee leaks", "pee outside", "spray", "splash", "low sides", "over the edge", "gap"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Run high-peer and corner-leak tests.", "Eliminate seam and lid gaps that channel urine outside.", "Show high-side height and entry height clearly in Listing."]
+    },
+    {
+      "id": "litter_tracking_mess",
+      "label": "Litter tracking / Mess control",
+      "positive_keywords": ["less tracking", "no tracking", "keeps litter in", "less mess", "contains litter", "anti tracking", "clean floor", "mat helps"],
+      "negative_keywords": ["tracks litter", "litter everywhere", "mess", "scatters", "litter outside", "spills", "dust everywhere", "gets everywhere"],
+      "severity": 4,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "performance",
+      "product_actions": ["Test exit paths, lid holes, entry height, and litter scatter.", "Use A+ visuals to show how mess is contained.", "Pair product claims with mat or anti-tracking design proof."]
+    },
+    {
+      "id": "odor_control",
+      "label": "Odor control / Non-absorbent material",
+      "positive_keywords": ["odor control", "no smell", "less smell", "keeps smell", "doesn't smell", "stainless", "does not absorb odor", "odor resistant", "fresh"],
+      "negative_keywords": ["bad smell", "strong smell", "urine smell", "odor problem", "bad odor", "stinks", "stinky", "absorbs odor", "holds smell", "plastic smell", "ammonia", "doesn't control odor"],
+      "severity": 5,
+      "fixability": 3,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Validate odor retention after repeated use.", "Prefer non-absorbent surfaces for premium positioning.", "Avoid strong odor claims without material and cleaning proof."]
+    },
+    {
+      "id": "easy_cleaning",
+      "label": "Easy cleaning / Hygiene",
+      "positive_keywords": ["easy to clean", "cleans easily", "wipe clean", "non stick", "nonstick", "easy scoop", "easy to wash", "rinse", "doesn't stick"],
+      "negative_keywords": ["hard to clean", "difficult to clean", "sticks", "clumps stick", "gunk", "dirty", "gross", "hard to scoop", "trapped litter", "crevices"],
+      "severity": 4,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "performance",
+      "product_actions": ["Remove crevices and hard-to-scoop corners.", "Run wet-clump release and rinse tests.", "Show cleaning sequence in A+."]
+    },
+    {
+      "id": "material_quality",
+      "label": "Material quality",
+      "positive_keywords": ["stainless steel", "metal", "thick plastic", "sturdy material", "well made", "quality material", "solid", "durable"],
+      "negative_keywords": ["cheap plastic", "flimsy", "thin plastic", "bends", "warped", "sharp edge", "rust", "dent", "scratched", "poor quality"],
+      "severity": 4,
+      "fixability": 3,
+      "business_impact": 5,
+      "kano_type": "performance",
+      "product_actions": ["Match accessory quality to the main body material.", "Specify material thickness and finish honestly.", "Inspect sharp edges, dents, warping, and plastic smell."]
+    },
+    {
+      "id": "structural_durability",
+      "label": "Structural durability / Lids and moving parts",
+      "positive_keywords": ["sturdy", "stable", "secure lid", "snaps on", "hinge", "doesn't tip", "solid construction", "holds up"],
+      "negative_keywords": ["broke", "broken", "cracked", "falls off", "lid falls", "lid also falls", "top falls", "hinge broke", "door broke", "flimsy lid", "won't stay", "spring broke", "handle broke"],
+      "severity": 5,
+      "fixability": 4,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Run lid, hinge, latch, handle, and drop tests.", "Treat moving parts as P0 failure points.", "Use stronger hardware for enclosed, top-entry, and waste-bin products."]
+    },
+    {
+      "id": "cat_acceptance",
+      "label": "Cat acceptance / Entry comfort",
+      "positive_keywords": ["cat uses it", "cats use it", "cat likes", "went right in", "easy entry", "low entry", "senior cat", "kitten", "comfortable for cat"],
+      "negative_keywords": ["cat won't use", "cat refused", "won't go in", "too high", "entry too small", "opening too small", "scared", "afraid", "hard to enter", "senior cat can't"],
+      "severity": 5,
+      "fixability": 3,
+      "business_impact": 5,
+      "kano_type": "must-have",
+      "product_actions": ["Validate entry height, opening size, internal space, and cat stress.", "Do not solve human mess control at the expense of cat willingness.", "Show suitable cat sizes and transition guidance."]
+    },
+    {
+      "id": "assembly_setup",
+      "label": "Assembly / Setup",
+      "positive_keywords": ["easy to assemble", "easy setup", "simple assembly", "instructions", "quick to put together", "fits together"],
+      "negative_keywords": ["hard to assemble", "instructions bad", "missing parts", "doesn't fit together", "holes don't line up", "difficult setup", "takes forever"],
+      "severity": 3,
+      "fixability": 4,
+      "business_impact": 4,
+      "kano_type": "performance",
+      "product_actions": ["Improve instructions, hardware labels, and pre-drilled alignment.", "Add assembly video or A+ module for furniture-style products.", "Run first-use setup tests."]
+    },
+    {
+      "id": "packaging_shipping",
+      "label": "Packaging / Shipping damage",
+      "positive_keywords": ["well packaged", "arrived perfect", "no damage", "packaged well", "fast delivery"],
+      "negative_keywords": ["arrived broken", "arrived cracked", "damaged", "box damaged", "scratched", "dented", "shipping damage", "pieces broken"],
+      "severity": 4,
+      "fixability": 4,
+      "business_impact": 4,
+      "kano_type": "must-have",
+      "product_actions": ["Run drop and compression packaging tests.", "Add corner protection for plastic, steel, and furniture panels.", "Track damage by carrier and batch."]
+    },
+    {
+      "id": "consumables_refills",
+      "label": "Consumables / Refill anxiety",
+      "positive_keywords": ["refill", "bags", "liners", "compatible", "regular bags", "saves bags", "easy refill", "scoop holder"],
+      "negative_keywords": ["refills expensive", "bags expensive", "proprietary bags", "hard to find refills", "bag doesn't fit", "waste of liners", "small opening"],
+      "severity": 3,
+      "fixability": 3,
+      "business_impact": 4,
+      "kano_type": "performance",
+      "product_actions": ["Prefer standard bag compatibility or clearly justify proprietary refills.", "Show refill cost and installation flow.", "Increase opening size for waste pails when reviews mention friction."]
+    },
+    {
+      "id": "home_aesthetics",
+      "label": "Home aesthetics / Furniture fit",
+      "positive_keywords": ["looks nice", "cute", "furniture", "hidden", "blends in", "decor", "side table", "cabinet", "attractive"],
+      "negative_keywords": ["ugly", "cheap looking", "doesn't match", "scratches", "door opens", "magnet weak", "takes too much space", "bulky"],
+      "severity": 2,
+      "fixability": 3,
+      "business_impact": 4,
+      "kano_type": "delighter",
+      "product_actions": ["For furniture products, use furniture-level hardware and finish QC.", "Show room placement and dimensions.", "Treat door magnets and panel damage as product-quality issues."]
+    },
+    {
+      "id": "value_price",
+      "label": "Value / Price",
+      "positive_keywords": ["worth", "value", "price", "good price", "reasonable", "worth the money", "great deal"],
+      "negative_keywords": ["expensive", "overpriced", "not worth", "waste of money", "too much", "cheap for the price"],
+      "severity": 3,
+      "fixability": 2,
+      "business_impact": 5,
+      "kano_type": "performance",
+      "product_actions": ["Align price with material, size, and odor/mess proof.", "Use Good/Better/Best tiers by material and form factor.", "Do not charge premium pricing for commodity plastic without a clear upgrade reason."]
+    }
+  ]
+}

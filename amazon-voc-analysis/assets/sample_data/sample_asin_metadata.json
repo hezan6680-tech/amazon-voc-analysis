@@ -1,0 +1,9 @@
+[
+  {"asin": "B0HOOK01", "brand": "Soundcore", "product_name": "Soundcore V20i Open-Ear Earbuds", "price": 69.99, "form_factor": "ear-hook", "seller": "AnkerDirect", "rank": 3},
+  {"asin": "B0CLIP01", "brand": "Soundcore", "product_name": "Soundcore C50i Clip-On Earbuds", "price": 99.99, "form_factor": "clip-on", "seller": "AnkerDirect", "rank": 6},
+  {"asin": "B0SHOK01", "brand": "SHOKZ", "product_name": "SHOKZ OpenFit 2+", "price": 179.99, "form_factor": "ear-hook", "seller": "SHOKZ", "rank": 1},
+  {"asin": "B0BONE01", "brand": "SHOKZ", "product_name": "SHOKZ OpenRun", "price": 129.95, "form_factor": "bone-conduction", "seller": "SHOKZ", "rank": 4},
+  {"asin": "B0BOSE01", "brand": "Bose", "product_name": "Bose Ultra Open Earbuds", "price": 299.00, "form_factor": "clip-on", "seller": "Bose", "rank": 2},
+  {"asin": "B0WHITE1", "brand": "OHAYO", "product_name": "OHAYO Open Ear Sport Earbuds", "price": 39.99, "form_factor": "ear-hook", "seller": "OHAYO-US", "rank": 12}
+]
+
